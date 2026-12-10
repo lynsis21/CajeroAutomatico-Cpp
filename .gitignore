@@ -1,0 +1,12 @@
+# Ejecutables y compilados
+*.exe
+*.o
+*.out
+a.out
+
+# CLion / JetBrains
+.idea/
+cmake-build-*/
+
+# Visual Studio Code
+.vscode/
